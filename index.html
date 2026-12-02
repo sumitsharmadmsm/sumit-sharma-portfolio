@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sumit Sharma — MBA candidate in Digital & Social Media Marketing. Portfolio in branding, digital marketing, and project work.">
+<title>Sumit Sharma — Strategy Meets Creativity</title>
+<style>
+:root{--paper:#f4f0e7;--ink:#171615;--muted:#6f6963;--coral:#c97861;--plum:#24151f;--line:rgba(23,22,21,.22);--white:#fffaf2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1200px,92%);margin:auto}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:24px 0;font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+.brandmark{display:flex;gap:12px;align-items:center;font-weight:700}
+.star{color:var(--coral);font-size:24px}
+nav{display:flex;gap:24px;flex-wrap:wrap}
+nav a{color:var(--muted);transition:color .2s}
+nav a:hover{color:var(--coral)}
+.hero{position:relative;padding:20px 0 48px;border-bottom:1px solid var(--line);overflow:hidden}
+.hero-word{font-size:clamp(5rem,18vw,15rem);line-height:.78;letter-spacing:-.085em;font-weight:900;text-align:center;white-space:nowrap;margin:0 0 30px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:end;gap:40px;position:relative}
+.hero-copy{padding:12px 0 20px}
+.kicker{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:var(--coral);font-weight:700}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(3rem,7vw,6.2rem);font-weight:400;line-height:.9;letter-spacing:-.06em;margin:15px 0}
+h1 span{display:block}
+.hero-sub{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--coral);font-weight:700}
+.intro{max-width:480px;line-height:1.7;color:#4f4944;font-size:15px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:13px 18px;border:1px solid var(--ink);font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn:hover{transform:translateY(-2px)}
+.portrait-wrap{position:relative;display:flex;justify-content:center;align-items:end;min-height:380px}
+.portrait-shape{position:absolute;width:82%;height:70%;bottom:0;background:var(--coral);border-radius:48% 48% 0 0}
+.portrait{position:relative;z-index:1;width:min(100%,420px);max-height:520px;object-fit:cover;object-position:center;border-radius:45% 45% 0 0;mix-blend-mode:multiply}
+.side-note{position:absolute;right:0;top:20%;writing-mode:vertical-rl;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.section{padding:70px 0;border-bottom:1px solid var(--line)}
+.section-head{display:grid;grid-template-columns:1fr 1.2fr;gap:28px;align-items:end;margin-bottom:34px}
+.section-title{font:400 clamp(2.2rem,5vw,4.2rem)/.92 Georgia,serif;letter-spacing:-.05em;margin:0}
+.section-title em{color:var(--coral);font-style:normal}
+.section-desc{max-width:520px;color:var(--muted);font-size:14px;line-height:1.65;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.about-text{font:clamp(1.5rem,3vw,2.6rem)/1.25 Georgia,serif}
+.about-details{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.detail{border-top:1px solid var(--line);padding-top:12px}
+.detail small{display:block;color:var(--coral);text-transform:uppercase;letter-spacing:.13em;font-size:10px;margin-bottom:8px}
+.detail p{margin:0;color:#4f4944;line-height:1.55;font-size:13px}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.project{border:1px solid var(--line);background:rgba(255,255,255,.25);overflow:hidden}
+.project-image{height:320px;background:#e6dfd3;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.project-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.project:hover .project-image img{transform:scale(1.035)}
+.project-body{padding:22px}
+.project-number{font:2rem Georgia,serif;color:var(--coral)}
+.project h3{font:2rem Georgia,serif;margin:8px 0 10px;font-weight:400}
+.project-meta{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.project p{font-size:14px;line-height:1.65;color:#514b45}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}
+.tag{border:1px solid var(--line);padding:7px 9px;font-size:10px;text-transform:uppercase;letter-spacing:.07em}
+.project-foot{border-top:1px solid var(--line);padding:13px 22px;display:flex;justify-content:space-between;align-items:center;font-size:11px;text-transform:uppercase;letter-spacing:.1em}
+.project-foot span{color:var(--coral)}
+.experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.experience-card{border-left:3px solid var(--coral);padding:4px 0 4px 24px}
+.experience-card h3{font:2rem Georgia,serif;font-weight:400;margin:0 0 8px}
+.experience-card .meta{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.experience-card p,.experience-card li{font-size:14px;line-height:1.65;color:#514b45}
+.education{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.edu-card{padding:22px;border:1px solid var(--line)}
+.edu-card h3{font:1.6rem Georgia,serif;font-weight:400;margin:0 0 10px}
+.edu-card p{margin:6px 0;color:var(--muted);font-size:13px;line-height:1.55}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.skill-group{background:var(--plum);color:var(--white);padding:22px;min-height:170px}
+.skill-group h3{font:1.4rem Georgia,serif;font-weight:400;margin:0 0 15px;color:#e9a08e}
+.skill-group p{font-size:13px;line-height:1.8;color:#f2e9e5;margin:0}
+.courses{columns:2;column-gap:35px;margin:0;padding-left:18px}
+.courses li{break-inside:avoid;font-size:13px;line-height:1.7;margin-bottom:8px;color:#514b45}
+.contact{background:var(--plum);color:var(--white);padding:70px 0}
+.contact .section-title{color:var(--white)}
+.contact .section-desc{color:#cfc2c8}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.contact-links{display:grid;gap:14px}
+.contact-links a{border-bottom:1px solid rgba(255,255,255,.25);padding:12px 0;display:flex;justify-content:space-between;font-size:14px}
+.contact-links a span{color:#e9a08e}
+.footer{padding:22px 0;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:760px){
+ nav{gap:12px;font-size:9px}
+ .hero-grid,.section-head,.about-grid,.projects,.experience-grid,.education,.contact-grid{grid-template-columns:1fr}
+ .hero-word{font-size:18vw;text-align:left}
+ .portrait-wrap{min-height:300px}
+ .portrait{max-height:370px;width:78%}
+ .side-note{right:5px}
+ .section{padding:50px 0}
+ .project-image{height:270px}
+ .skills-grid{grid-template-columns:1fr 1fr}
+ .about-details{gap:14px}
+ .courses{columns:1}
+ .case-grid,.rubric-roadmap,.certificate-grid{grid-template-columns:1fr}
+ .aspiration-panel{padding:22px}
+}
+@media(max-width:460px){.skills-grid{grid-template-columns:1fr}.topbar{align-items:flex-start;gap:15px}.topbar nav{max-width:190px;justify-content:flex-end}}
+ 
+.aspiration-panel{background:var(--plum);color:var(--white);padding:28px 32px;margin:0 0 34px;max-width:900px}
+.aspiration-panel p{font:clamp(1.35rem,2.6vw,2.25rem)/1.35 Georgia,serif;margin:12px 0 0}
+.case-study{margin-top:26px;border-top:1px solid var(--line);padding:24px 0}
+.case-study h4{font:1.55rem Georgia,serif;font-weight:400;margin:0 0 15px}
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.case-grid div{border-top:1px solid var(--line);padding-top:10px}
+.case-grid strong{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--coral);margin-bottom:7px}
+.case-grid p{font-size:13px;line-height:1.65;color:#514b45;margin:0}
+.evidence-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.evidence-links a{font-size:11px;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--line);padding:10px 12px}
+.evidence-note{font-size:12px;color:var(--muted);line-height:1.6;margin-top:12px}
+.certificate-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
+.certificate{border:1px solid var(--line);padding:16px}
+.certificate h4{font:1.1rem Georgia,serif;font-weight:400;margin:0 0 7px}
+.certificate p{font-size:11px;color:var(--muted);line-height:1.5;margin:0}
+.rubric-roadmap{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.roadmap-item{background:rgba(255,255,255,.3);border:1px solid var(--line);padding:18px}
+.roadmap-item h3{font:1.35rem Georgia,serif;font-weight:400;margin:0 0 8px}
+.roadmap-item p{font-size:13px;line-height:1.6;color:#514b45;margin:0}
+.profile-strip{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.profile-strip a{border-bottom:1px solid var(--coral);padding:10px 0;font-size:13px;margin-right:18px}
+</style>
+</head>
+<body>
+<header class="container topbar">
+  <a class="brandmark" href="#home"><span class="star">✳</span><span>Sumit Sharma<br><small style="font-weight:400;color:#777">Digital Marketing</small></span></a>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#growth">Growth plan</a><a href="#contact">Contact ↗</a>
+  </nav>
+</header>
+
+<main>
+<section class="container hero" id="home">
+  <p class="hero-word">PORTFOLIO</p>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="kicker">Hello, I'm</div>
+      <h1><span>Sumit</span><span>Sharma</span></h1>
+      <div class="hero-sub">Strategy meets creativity</div>
+      <p class="intro">I aspire to build a career in digital and social media marketing, with a focus on brand strategy, audience insight and creative campaigns. Through my MBA and project work, I want to help businesses communicate clearly, earn attention and turn meaningful brand stories into measurable customer engagement.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#projects">Explore my work <span>↗</span></a>
+        <a class="btn" href="assets/Sumit-Sharma-Resume.pdf" target="_blank" rel="noopener">View resume <span>↗</span></a>
+      </div>
+    </div>
+    <div class="portrait-wrap">
+      <div class="portrait-shape"></div>
+      <img class="portrait" src="assets/sumit-portrait.jpg" alt="Sumit Sharma professional portrait">
+      <div class="side-note">Digital marketing · Branding · Social media</div>
+    </div>
+  </div>
+</section>
+
+<section class="container section" id="about">
+  <div class="section-head">
+    <h2 class="section-title">A little about<br><em>my journey</em></h2>
+    <p class="section-desc">I combine business learning with creative curiosity—exploring how products are positioned, how stories shape brands, and how digital channels connect ideas with people.</p>
+  </div>
+  <div class="aspiration-panel">
+    <div class="kicker">Career aspiration</div>
+    <p>My goal is to begin as a Digital Marketing / Social Media Marketing intern, develop practical expertise in content strategy, campaign execution and performance analysis, and grow into a brand or digital marketing strategist.</p>
+  </div>
+  <div class="about-grid">
+    <div class="about-text">“I believe good marketing starts with understanding people—and turns that understanding into clear, creative communication.”</div>
+    <div class="about-details">
+      <div class="detail"><small>Current study</small><p>MBA – Digital &amp; Social Media Marketing<br>Lovely Professional University</p></div>
+      <div class="detail"><small>Undergraduate</small><p>B.Com (Honours)<br>Gauhati University</p></div>
+      <div class="detail"><small>Career focus</small><p>Digital marketing, social media strategy and brand development</p></div>
+      <div class="detail"><small>Based in</small><p>Phagwara, Punjab / Guwahati, Assam, India</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="container section" id="projects">
+  <div class="section-head">
+    <h2 class="section-title">Selected<br><em>projects</em></h2>
+    <p class="section-desc">Academic and hands-on work that helped me explore brand building, product thinking and business operations.</p>
+  </div>
+  <div class="projects">
+    <article class="project">
+      <div class="project-image"><img src="assets/reflora-logo.png" alt="Reflora brand logo, Where Waste Blooms Again"></div>
+      <div class="project-body">
+        <div class="project-number">01 / Brand development</div>
+        <h3>Reflora</h3>
+        <div class="project-meta">Brand Development &amp; Sales Project</div>
+        <p>A sustainable handcrafted-flower concept using discarded energy-drink cans. The project explored an eco-conscious product proposition for gifting and décor, including brand positioning, product pricing and a sales approach.</p>
+        <div class="tags"><span class="tag">Brand identity</span><span class="tag">Positioning</span><span class="tag">Pricing</span><span class="tag">Sustainable product</span></div>
+      </div>
+      <div class="project-foot"><span>Where waste blooms again</span><span>↗</span></div>
+    </article>
+    <article class="project">
+      <div class="project-image"><img src="assets/reflora-can-flower.jpg" alt="Handmade flower made from a used energy drink can"></div>
+      <div class="project-body">
+        <div class="project-number">02 / Product concept</div>
+        <h3>From can to flower</h3>
+        <div class="project-meta">Reflora · Upcycled décor</div>
+        <p>The product transforms a discarded can into a handcrafted decorative flower. The visual story connects reuse with gifting and personal-space décor, supporting Reflora’s tagline and product identity.</p>
+        <div class="tags"><span class="tag">Product concept</span><span class="tag">Upcycling</span><span class="tag">Gift &amp; décor</span></div>
+      </div>
+      <div class="project-foot"><span>Reflora product visual</span><span>↗</span></div>
+    </article>
+    <article class="project">
+      <div class="project-image"><img src="assets/ahuja-sweet-shop-visit.jpg" alt="Ahuja Sweet Shop storefront during the live project field visit"></div>
+      <div class="project-body">
+        <div class="project-number">03 / Live project</div>
+        <h3>Ahuja Sweet Shop</h3>
+        <div class="project-meta">OPRM639 · Operations Management</div>
+        <p>Field-based academic project studying operational processes and workflow at Ahuja Sweet Shop, Kapurthala, to understand business efficiency and identify potential improvement areas.</p>
+        <div class="tags"><span class="tag">Field study</span><span class="tag">Operations</span><span class="tag">Workflow analysis</span></div>
+      </div>
+      <div class="project-foot"><span>Kapurthala, Punjab</span><span>↗</span></div>
+    </article>
+  </div>
+
+  <article class="case-study">
+    <h4>Project case study — Reflora</h4>
+    <div class="case-grid">
+      <div><strong>Objective</strong><p>Develop a brand and market proposition for handcrafted flowers made from recovered energy-drink cans.</p></div>
+      <div><strong>Audience & positioning</strong><p>Primary audience: LPU students aged 18–25 looking for room/desk décor and distinctive gifts; secondary audience: young professionals and gift buyers. Positioning: a handmade upcycled décor flower with a visible transformation story.</p></div>
+      <div><strong>Product & pricing</strong><p>Reflora flower: ₹349. A separate made-to-order display product appears in the project deck at ₹2,500. These are stated project prices, not evidence of sales volume.</p></div>
+      <div><strong>Work covered</strong><p>Brand name and logo, tagline “Where Waste Blooms Again,” product story, segmentation, targeting, positioning, substitute mapping, pricing and digital content concepts.</p></div>
+      <div><strong>Production / evidence</strong><p>The project deck records 60 flowers produced. Its sales-value scenario is explicitly not recorded revenue; no actual revenue claim is made here.</p></div>
+      <div><strong>Learning</strong><p>Translate a product’s material origin into a clear brand story, match the proposition to a reachable audience and separate production evidence from actual sales performance.</p></div>
+    </div>
+    <div class="evidence-links"><a href="assets/Reflora-Brand-Development-Project.pptx" target="_blank" rel="noopener">View project deck ↗</a><a href="assets/reflora-logo.png" target="_blank" rel="noopener">Brand logo ↗</a><a href="assets/reflora-can-flower.jpg" target="_blank" rel="noopener">Product photo ↗</a></div>
+  </article>
+
+  <article class="case-study">
+    <h4>Project case study — Ahuja Sweet Shop</h4>
+    <div class="case-grid">
+      <div><strong>Project & method</strong><p>OPRM639 Operations Management and Research-I live project. A field study at Ahuja Sweet Shop, Surya Complex, ASR Road, Kapurthala, with site observation and owner interview.</p></div>
+      <div><strong>Scope</strong><p>Production process, process selection, facility layout, capacity planning, demand forecasting, IT-enabled operations and location decision.</p></div>
+      <div><strong>Operating model</strong><p>Hybrid batch production: make-to-stock for counter sales and make-to-order for bulk/custom orders. Reported operating shifts: 5 AM–1 PM and 1 PM–9 PM.</p></div>
+      <div><strong>Reported figures</strong><p>The report records approximately 500 kg of sweets/day normally and up to 2,000 kg/day at festivals, based on owner-reported figures not independently verified.</p></div>
+      <div><strong>Findings</strong><p>Experienced workforce and in-house dairy preparation; seasonal demand; manual inventory alongside digital billing; multi-floor material movement and hand-carrying finished products to retail.</p></div>
+      <div><strong>Recommendations</strong><p>Use daily/product-wise production records, inventory minimums, festival demand plans, improved material handling, documented quality checks and gradual use of sales data for forecasting.</p></div>
+    </div>
+    <div class="evidence-links"><a href="assets/Ahuja-Sweet-Shop-Live-Project.pdf" target="_blank" rel="noopener">View live project report ↗</a><a href="assets/ahuja-sweet-shop-visit.jpg" target="_blank" rel="noopener">Field visit photo ↗</a></div>
+    <p class="evidence-note">Project limitations: sales records were not made available during the field study; owner-reported operating figures are identified as such in the report.</p>
+  </article>
+</section>
+
+<section class="container section" id="experience">
+  <div class="section-head">
+    <h2 class="section-title">Experience &amp;<br><em>education</em></h2>
+    <p class="section-desc">Learning through academic work, event hosting and collaboration.</p>
+  </div>
+  <div class="experience-grid">
+    <div class="experience-card">
+      <h3>Event Host</h3>
+      <div class="meta">Esports Events &amp; Community · 6 months</div>
+      <p>Hosted esports events, engaged audiences and maintained smooth event flow. Coordinated with participants and organizers to support event planning and execution.</p>
+      <p>Developed public speaking, presentation, audience engagement and real-time problem-solving skills.</p>
+    </div>
+    <div class="experience-card">
+      <h3>Experience evidence &amp; learning</h3>
+      <div class="meta">Evidence available in resume</div>
+      <p>My resume records six months of eSports event-hosting experience. The work involved hosting, audience engagement and coordinating event flow with participants and organisers.</p>
+      <p><strong>Skills developed:</strong> public speaking, communication, adaptability, teamwork and handling live audiences.</p>
+      <div class="evidence-links"><a href="assets/Sumit-Sharma-Resume.pdf" target="_blank" rel="noopener">Resume evidence ↗</a></div>
+      <p class="evidence-note">Event-specific certificates, posters, photographs and competition/hackathon records have not been supplied for this version, so no event names or participation awards are claimed.</p>
+    </div>
+    <div class="experience-card">
+      <h3>Education</h3>
+      <div class="meta">Academic background</div>
+      <ul>
+        <li>MBA – Digital &amp; Social Media Marketing, Lovely Professional University · 2026–2028</li>
+        <li>Bachelor of Commerce (Honours), Gauhati University · 2022–2025</li>
+        <li>Army Public School · Class XII, 2022</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="container section" id="skills">
+  <div class="section-head">
+    <h2 class="section-title">Skills &amp;<br><em>learning</em></h2>
+    <p class="section-desc">A growing toolkit across marketing, creative execution, analytics and professional communication.</p>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-group"><h3>Marketing</h3><p>Digital marketing<br>Social media marketing<br>Brand development<br>Product positioning<br>Marketing research<br>Content marketing<br>SEO foundations<br>Email marketing</p></div>
+    <div class="skill-group"><h3>Tools</h3><p>Microsoft Excel<br>Canva<br>Power BI<br>Tableau</p></div>
+    <div class="skill-group"><h3>Professional</h3><p>Communication<br>Analytical thinking<br>Creativity<br>Problem-solving<br>Teamwork<br>Adaptability<br>Leadership<br>Event coordination</p></div>
+  </div>
+  <div style="margin-top:36px">
+    <h3 style="font:1.8rem Georgia,serif;font-weight:400">Courses &amp; certifications</h3>
+    <ul class="courses">
+      <li>Advanced as a Digital Marketing Specialist</li>
+      <li>Content Marketing: Blogging for Business</li>
+      <li>Email and Newsletter Marketing Foundations</li>
+      <li>Everyday AI Concepts</li>
+      <li>Excel Essential Training – Microsoft 365</li>
+      <li>SEO Foundations</li>
+      <li>Strategic Content Marketing: Attract, Engage and Retain</li>
+      <li>Digital Marketing in the AI Era – SWAYAM</li>
+    </ul>
+    <p style="font-size:11px;color:var(--muted)">Course titles are listed from my resume. Please refer to individual credentials for completion and verification details.</p>
+  </div>
+</section>
+
+<section class="container section" id="credentials">
+  <div class="section-head">
+    <h2 class="section-title">Credentials &amp;<br><em>profile links</em></h2>
+    <p class="section-desc">Professional learning and profile links aligned with my digital marketing pathway. Course titles are taken from my resume; individual certificate files or verification URLs can be added when available.</p>
+  </div>
+  <div class="certificate-grid">
+    <div class="certificate"><h4>Advanced as a Digital Marketing Specialist</h4><p>Digital marketing · listed on resume</p></div>
+    <div class="certificate"><h4>Content Marketing: Blogging for Business</h4><p>Content marketing · listed on resume</p></div>
+    <div class="certificate"><h4>Email and Newsletter Marketing Foundations</h4><p>Email marketing · listed on resume</p></div>
+    <div class="certificate"><h4>Everyday AI Concepts</h4><p>AI literacy · listed on resume</p></div>
+    <div class="certificate"><h4>Excel Essential Training – Microsoft 365</h4><p>Spreadsheet skills · listed on resume</p></div>
+    <div class="certificate"><h4>SEO Foundations</h4><p>Search engine optimisation · listed on resume</p></div>
+    <div class="certificate"><h4>Strategic Content Marketing: Attract, Engage and Retain</h4><p>Content strategy · listed on resume</p></div>
+    <div class="certificate"><h4>Digital Marketing in the AI Era – SWAYAM</h4><p>Digital marketing learning · listed on resume</p></div>
+  </div>
+  <p class="evidence-note">Credential scans, issue dates and verification links are not currently included. Add the original certificate PDFs or public verification links to strengthen this criterion; this page does not represent unverified credentials as verified.</p>
+  <div class="profile-strip">
+    <a href="https://www.linkedin.com/in/sumit-sharma-6797b1279/" target="_blank" rel="noopener">LinkedIn professional profile ↗</a>
+    <a href="assets/Sumit-Sharma-Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a>
+    <a href="assets/Reflora-Brand-Development-Project.pptx" target="_blank" rel="noopener">Reflora project deck ↗</a>
+    <a href="assets/Ahuja-Sweet-Shop-Live-Project.pdf" target="_blank" rel="noopener">Ahuja live project report ↗</a>
+  </div>
+</section>
+
+<section class="container section" id="growth">
+  <div class="section-head">
+    <h2 class="section-title">Innovation &amp;<br><em>development plan</em></h2>
+    <p class="section-desc">The assignment asks for additional activities and areas for further improvement. This section records current evidence and the next steps honestly.</p>
+  </div>
+  <div class="rubric-roadmap">
+    <div class="roadmap-item"><h3>Innovation / entrepreneurial thinking</h3><p>Reflora is an academic brand and product concept that reuses discarded energy-drink cans to create handmade décor. The project explores product value, audience fit, brand identity and pricing. It is presented as a student project, not a registered startup.</p></div>
+    <div class="roadmap-item"><h3>Leadership &amp; volunteering</h3><p>Event hosting demonstrates audience-facing responsibility and coordination. No separate formal volunteering role, leadership title or award has been supplied for this portfolio version.</p></div>
+    <div class="roadmap-item"><h3>Research / analytical work</h3><p>Ahuja Sweet Shop is a field-based operations study using observation and owner interview. It includes process mapping, operational analysis and practical recommendations; sales records were unavailable, so forecasting uses a clearly labelled illustrative approach in the report.</p></div>
+    <div class="roadmap-item"><h3>Next evidence to add</h3><p>Upload certificate scans/verification links; add event posters or participation proof; add project presentation screenshots and any authentic customer feedback; document personal contribution and measured results where records exist.</p></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Let’s create<br><em>something meaningful</em></h2>
+      <p class="section-desc">I’m seeking opportunities to learn, collaborate and contribute to digital marketing and social media projects.</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <p class="kicker">Open to internship opportunities</p>
+        <h2 style="font:clamp(2rem,4vw,3.5rem)/1 Georgia,serif;font-weight:400;margin:16px 0">Have a project in mind?<br>Let’s connect.</h2>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:ron243211@gmail.com">ron243211@gmail.com <span>↗</span></a>
+        <a href="https://www.linkedin.com/in/sumit-sharma-6797b1279/" target="_blank" rel="noopener">LinkedIn profile <span>↗</span></a>
+        <a href="assets/Sumit-Sharma-Resume.pdf" target="_blank" rel="noopener">Download resume <span>↗</span></a>
+        <a href="#home">Back to top <span>↑</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="container footer"><span>© <span id="year"></span> Sumit Sharma</span><span>Strategy meets creativity</span><span>Built for GitHub Pages</span></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
